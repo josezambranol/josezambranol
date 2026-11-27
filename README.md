@@ -60,8 +60,8 @@ Desarrollador enfocado en **Backend con Java (17/21) y Spring Boot 3**, construc
 ## 🚀 Proyectos Destacados
 
 ### ⛵ [Odyssey](https://github.com/josezambranol/Odyssey) · [![CI](https://github.com/josezambranol/Odyssey/actions/workflows/ci.yml/badge.svg)](https://github.com/josezambranol/Odyssey/actions/workflows/ci.yml)
-Plataforma turística inteligente (**PWA Offline-First**, **ES / EN**) para Cartagena de Indias con **Java 21 Virtual Threads**, **Streaming IA por SSE + Voz**, **RAG Semántico Vectorial**, radar geoespacial **MongoDB `2dsphere` + Haversine**, **OTP blindado** y observabilidad **Prometheus**.  
-`Java 21` · `Spring Boot 3.2` · `Spring Security 6` · `MySQL 8` · `MongoDB 7` · `Redis 7` · `PWA` · `Docker` · `39 Tests CI`
+Plataforma turística inteligente (**PWA Offline-First**, **ES / EN**) para Cartagena de Indias con **Java 21 Virtual Threads**, **Streaming IA por SSE + Voz**, **RAG Semántico Vectorial**, radar geoespacial **Haversine en MySQL**, **OTP blindado** y observabilidad **Prometheus**.  
+`Java 21` · `Spring Boot 3.2` · `Spring Security 6` · `MySQL 8` · `Haversine` · `Vector RAG` · `SSE` · `PWA` · `Docker` · `38 Tests CI`
 
 <br/>
 
