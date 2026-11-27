@@ -2,11 +2,19 @@
 
 <img src="./assets/banner.gif?v=6" width="100%" alt="Banner Jose Daniel Zambrano Luna" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-josedanielluna-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/josedanielluna)
-[![Email](https://img.shields.io/badge/Email-josedaniellunamarimon@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:josedaniellunamarimon@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-josezambranol-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/josezambranol)
+<p align="center">
+  <a href="https://www.linkedin.com/in/josedanielluna">
+    <img src="https://img.shields.io/badge/LinkedIn-josedanielluna-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0xOSAzYTIgMiAwIDAgMSAyIDJ2MTRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJWNUMzIDMuOSAzLjkgMyA1IDNoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMjggMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43NU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4=&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:josedaniellunamarimon@gmail.com">
+    <img src="https://img.shields.io/badge/Email-josedaniellunamarimon@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://github.com/josezambranol">
+    <img src="https://img.shields.io/badge/GitHub-josezambranol-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
-📍 **Cartagena de Indias, Colombia** · 🎓 **Fundación Universitaria Tecnológico Comfenalco** *(5.º semestre)*
+📍 **Cartagena de Indias, Colombia** · 🎓 **Fundación Universitaria Tecnológico Comfenalco** *(Tecnología en Desarrollo de Software)*
 
 </div>
 
@@ -14,11 +22,11 @@
 
 ## 👨‍💻 Sobre mí
 
-Desarrollador enfocado en **Backend con Java (17/21) y Spring Boot 3**, construcción de **APIs REST seguras**, bases de datos relacionales/NoSQL y contenerización con **Docker**. Me gusta aprender construyendo productos reales con pruebas automatizadas e integración continua.
+Desarrollador enfocado en **Backend con Java (17/21) y Spring Boot 3**, construcción de **APIs REST seguras**, arquitecturas políglotas (**MySQL, PostgreSQL, MongoDB, Redis**), streaming en tiempo real (**SSE / Virtual Threads**) y contenerización con **Docker**. Me apasiona aprender construyendo productos reales con pruebas automatizadas e integración continua.
 
-- 🛡️ **Seguridad y Calidad:** Spring Security 6, JWT, RBAC, Bucket4j, sanitización XSS, JUnit 5, Mockito, Testcontainers y Playwright.
+- 🛡️ **Seguridad y Calidad:** Spring Security 6 (Zero-Trust, RBAC, JWT, OTP anti-fuerza bruta), Bucket4j, sanitización XSS, JUnit 5, Mockito, Testcontainers y Playwright.
 - ⚡ **Flujo de Ingeniería & Productividad:** Diseño la arquitectura y lógica de negocio desde las bases, apoyándome en herramientas de IA como **Claude** y **Antigravity** para acelerar pruebas, refactorizaciones, automatizaciones y revisión técnica.
-- 🤖 **En progreso:** Automatizaciones de procesos, scripts de productividad e infraestructura con Python, Java y CI/CD.
+- 🤖 **Enfoque actual:** Hilos virtuales (*Project Loom*), RAG semántico vectorial, observabilidad con `Spring Boot Actuator` + `Micrometer Prometheus` y CI/CD con GitHub Actions.
 
 ---
 
@@ -26,20 +34,24 @@ Desarrollador enfocado en **Backend con Java (17/21) y Spring Boot 3**, construc
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,mongodb,redis,docker,ts,react,python,git,githubactions&perline=12" alt="Stack Tecnológico" />
+<img src="./assets/stack-icons.svg" alt="Stack Tecnológico" width="720" />
 
 <br/><br/>
 
-![Java](https://img.shields.io/badge/Java%2017%20|%2021-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring%20Boot%203-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![Spring Security](https://img.shields.io/badge/Spring%20Security%206-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+<p align="center">
+  <img src="https://img.shields.io/badge/Java%2017%20%7C%2021-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java 17 | 21" />
+  <img src="https://img.shields.io/badge/Spring%20Boot%203-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot 3" />
+  <img src="https://img.shields.io/badge/Spring%20Security%206-6DB33F?style=for-the-badge&logo=springsecurity&logoColor=white" alt="Spring Security 6" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Claude%20AI-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude AI" />
+  <img src="https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Antigravity" />
+</p>
 
 </div>
 
@@ -48,8 +60,8 @@ Desarrollador enfocado en **Backend con Java (17/21) y Spring Boot 3**, construc
 ## 🚀 Proyectos Destacados
 
 ### ⛵ [Odyssey](https://github.com/josezambranol/Odyssey) · [![CI](https://github.com/josezambranol/Odyssey/actions/workflows/ci.yml/badge.svg)](https://github.com/josezambranol/Odyssey/actions/workflows/ci.yml)
-Plataforma turística bilingüe (**ES / EN**) para Cartagena con **API REST v1 (Swagger)**, consultas geoespaciales Haversine, verificación **OTP por correo** y asistente híbrido con **Google Gemini**.  
-`Java 21` · `Spring Boot 3.2` · `Spring Security 6` · `MySQL 8` · `Thymeleaf` · `Leaflet` · `Docker` · `34 Tests CI`
+Plataforma turística inteligente (**PWA Offline-First**, **ES / EN**) para Cartagena de Indias con **Java 21 Virtual Threads**, **Streaming IA por SSE + Voz**, **RAG Semántico Vectorial**, radar geoespacial **MongoDB `2dsphere` + Haversine**, **OTP blindado** y observabilidad **Prometheus**.  
+`Java 21` · `Spring Boot 3.2` · `Spring Security 6` · `MySQL 8` · `MongoDB 7` · `Redis 7` · `PWA` · `Docker` · `39 Tests CI`
 
 <br/>
 
@@ -71,9 +83,9 @@ Bot de Discord **24/7** para control de horarios académicos y recordatorios con
 
 ---
 
-## ⚙️ Próximos Enfoques: Automatizaciones & Observabilidad
-- Flujos de **automatización** (scripts, bots, tareas programadas y pipelines de CI/CD con GitHub Actions).
-- **Observabilidad y telemetría** en servicios Spring Boot (`Spring Boot Actuator`, `Micrometer`, health checks y métricas).
+## ⚙️ Próximos Enfoques: IA Vectorial & Observabilidad Cloud-Native
+- Búsqueda semántica con **Embeddings Vectoriales** y arquitecturas híbridas resilientes.
+- **Observabilidad y telemetría** en servicios Spring Boot (`Spring Boot Actuator`, `Micrometer Prometheus`, sondas `liveness/readiness` y pipelines DevSecOps).
 
 ---
 
