@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="154" height="28" viewBox="0 0 154 28" role="img" aria-label="Contacto por Email">
+  <title>Email: josedaniellunamarimon@gmail.com</title>
+  <rect width="154" height="28" rx="4" fill="#EA4335"/>
+  <rect width="34" height="28" rx="4" fill="#C53226"/>
+  <rect x="30" width="4" height="28" fill="#C53226"/>
+  <path fill="#FFFFFF" d="M24 8.5H10c-.83 0-1.5.67-1.5 1.5v8c0 .83.67 1.5 1.5 1.5h14c.83 0 1.5-.67 1.5-1.5v-8c0-.83-.67-1.5-1.5-1.5zm0 2l-7 4.4-7-4.4V10l7 4.4 7-4.4v.5z"/>
+  <text x="94" y="17.8" fill="#FFFFFF" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" font-weight="700" text-anchor="middle" letter-spacing="0.8">CONTACTO EMAIL</text>
+</svg>
