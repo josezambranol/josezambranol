@@ -25,7 +25,7 @@
 Desarrollador **Backend con Java (17 / 21) y Spring Boot 3**, enfocado en diseñar APIs REST seguras, persistencia relacional optimizada y productos web resilientes probados de extremo a extremo.
 
 - **Arquitectura y Seguridad:** `Spring Security 6` (RBAC, JWT, OTP), `Virtual Threads`, streaming `SSE`, búsqueda semántica vectorial y observabilidad con `Actuator + Prometheus`.
-- **Flujo de trabajo:** Diseño la arquitectura y lógica de negocio desde las bases, apalancándome en **Claude** y **Antigravity** para acelerar pruebas automatizadas, refactorización y CI/CD.
+- **Calidad e Ingeniería:** Migraciones versionadas (`Flyway`), pruebas unitarias, de integración y E2E (`JUnit 5`, `MockMvc`, `Testcontainers`, `Playwright`), cobertura con `JaCoCo`, escaneo de seguridad (`Trivy`, `OWASP Top 10`) y `CI/CD` en GitHub Actions.
 
 ---
 
@@ -41,7 +41,7 @@ Desarrollador **Backend con Java (17 / 21) y Spring Boot 3**, enfocado en diseñ
 
 | Proyecto | Enfoque Técnico | Stack |
 | :--- | :--- | :--- |
-| ⛵ **[Odyssey v5.0](https://github.com/josezambranol/Odyssey)** <br/> [![CI](https://github.com/josezambranol/Odyssey/actions/workflows/ci.yml/badge.svg)](https://github.com/josezambranol/Odyssey/actions/workflows/ci.yml) | Plataforma **Smart Destination & PWA Offline-First** con Visión Multimodal anti-sobrecobros, Pases QR `HMAC-SHA256`, motor semántico vectorial, streaming `SSE` + Voz y cumplimiento Habeas Data. | `Java 21` `Spring Boot 3` `MySQL 8` `Multimodal AI` `PWA` `Docker` |
+| ⛵ **[Odyssey v5.0](https://github.com/josezambranol/Odyssey)** · **[🌐 Demo](https://josezambranol.github.io/Odyssey/)** <br/> [![CI](https://github.com/josezambranol/Odyssey/actions/workflows/ci.yml/badge.svg)](https://github.com/josezambranol/Odyssey/actions/workflows/ci.yml) | Plataforma **Smart Destination & PWA Offline-First** con Visión Multimodal anti-sobrecobros, Pases QR `HMAC-SHA256`, motor semántico vectorial, streaming `SSE` + Voz y cumplimiento Habeas Data. | `Java 21` `Spring Boot 3` `MySQL 8` `Multimodal AI` `PWA` `Docker` |
 | 🏋️ **[CalisTrainer](https://github.com/josezambranol/calis-trainer)** <br/> [![CI](https://github.com/josezambranol/calis-trainer/actions/workflows/ci.yml/badge.svg)](https://github.com/josezambranol/calis-trainer/actions/workflows/ci.yml) | PWA de entrenamiento personal adaptativo sin equipamiento, modo offline y pasarela de pagos sandbox con pruebas E2E. | `Java 21` `Spring Boot 3.5` `React 19` `TypeScript` `PostgreSQL` `Playwright` |
 | 💈 **[Barber-Pro](https://github.com/josezambranol/barber-pro)** <br/> [![CI](https://github.com/josezambranol/barber-pro/actions/workflows/ci.yml/badge.svg)](https://github.com/josezambranol/barber-pro/actions/workflows/ci.yml) | Sistema de reservas públicas por token `UUID v4`, panel administrativo RBAC con JWT rotativo, rate limiting (`Bucket4j`) y auditoría. | `Java 17` `Spring Boot 3.3` `Spring Security 6` `PostgreSQL` `Flyway` |
 | 🤖 **[MiniJefe Bot](https://github.com/josezambranol/minijefe-discord-bot)** <br/> [![CI](https://github.com/josezambranol/minijefe-discord-bot/actions/workflows/ci.yml/badge.svg)](https://github.com/josezambranol/minijefe-discord-bot/actions/workflows/ci.yml) | Bot asíncrono 24/7 en Discord con Gemini Function Calling, tarjetas gráficas dinámicas y recordatorios periódicos en lenguaje natural. | `Python 3.12` `Discord.py` `aiosqlite` `Pillow` |
