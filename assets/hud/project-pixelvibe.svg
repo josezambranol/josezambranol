@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 226" width="100%" role="img" aria-label="PixelVibe">
+  <defs>
+    <linearGradient id="cardBg-pixelvibe" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A1222"/>
+      <stop offset="55%" stop-color="#0B1528"/>
+      <stop offset="100%" stop-color="#080D18"/>
+    </linearGradient>
+    <linearGradient id="topBar-pixelvibe" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0.95"/>
+      <stop offset="60%" stop-color="#38BDF8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanBeam-pixelvibe" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#A855F7" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#A855F7" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#A855F7" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-pixelvibe" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#38BDF8" stroke-opacity="0.045" stroke-width="0.7"/>
+    </pattern>
+    <clipPath id="clip-pixelvibe">
+      <polygon points="14,3 406,3 417,14 417,212 406,223 14,223 3,212 3,14"/>
+    </clipPath>
+    <filter id="glow-pixelvibe" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .font-mono { font-family: 'Segoe UI', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .font-sans { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif; }
+      .led { animation: ledPulse 2.2s ease-in-out infinite; animation-delay: 2.1s; }
+      .scanline { animation: scanDown 6.5s linear infinite; animation-delay: 2.1s; }
+      @keyframes ledPulse { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes scanDown { 0% { transform: translateY(-40px); } 100% { transform: translateY(250px); } }
+    </style>
+  </defs>
+
+  <!-- Chamfered card body with subtle blueprint grid & animated scanline -->
+  <g clip-path="url(#clip-pixelvibe)">
+    <rect x="0" y="0" width="420" height="226" fill="url(#cardBg-pixelvibe)"/>
+    <rect x="0" y="0" width="420" height="226" fill="url(#grid-pixelvibe)"/>
+    <rect x="0" y="0" width="420" height="36" fill="url(#scanBeam-pixelvibe)" class="scanline"/>
+  </g>
+
+  <!-- Outer HUD border -->
+  <polygon points="14,3 406,3 417,14 417,212 406,223 14,223 3,212 3,14" fill="none" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1"/>
+
+  <!-- Glowing Stark corner brackets -->
+  <g stroke="#A855F7" stroke-width="1.8" fill="none" filter="url(#glow-pixelvibe)">
+    <polyline points="3,30 3,14 14,3 34,3"/>
+    <polyline points="386,3 406,3 417,14 417,30"/>
+    <polyline points="3,196 3,212 14,223 34,223"/>
+    <polyline points="386,223 406,223 417,212 417,196"/>
+  </g>
+
+  <!-- Top telemetry header -->
+  <text x="22" y="25" fill="#A855F7" font-size="9.5" font-weight="700" letter-spacing="1.6" class="font-mono">MK-04 // AUDIO DSP CONSOLE</text>
+
+  <!-- Status pill (CI Passing / Release) -->
+  <g transform="translate(310, 11)">
+    <rect width="88" height="19" rx="3" fill="#07131E" stroke="#F59E0B" stroke-opacity="0.55" stroke-width="0.9"/>
+    <circle cx="11" cy="9.5" r="3" fill="#F59E0B" class="led" filter="url(#glow-pixelvibe)"/>
+    <text x="20" y="13" fill="#F59E0B" font-size="9" font-weight="700" letter-spacing="0.7" class="font-mono">REL: v3.4.0</text>
+  </g>
+
+  <!-- Title & glowing accent underline -->
+  <text x="22" y="55" fill="#F8FAFC" font-size="20" font-weight="700" letter-spacing="0.4" class="font-sans">PixelVibe</text>
+  <rect x="22" y="63" width="376" height="1.5" fill="url(#topBar-pixelvibe)"/>
+
+  <!-- Technical description -->
+  <text x="22" y="84" fill="#CBD5E1" font-size="11.5" class="font-sans">Consola musical 8/16-Bit multi-servicio (Spotify PKCE,</text>
+  <text x="22" y="101" fill="#CBD5E1" font-size="11.5" class="font-sans">YT Music, Deezer, Windows SMTC) con motor Web Audio DSP</text>
+  <text x="22" y="118" fill="#CBD5E1" font-size="11.5" class="font-sans">de 6 bandas, FFT en vivo, Equalizer APO y Karaoke O(log n).</text>
+
+  <!-- Tech Stack HUD Chips -->
+  
+      <g transform="translate(22, 148)">
+        <rect width="79" height="18" rx="3" fill="#0F1C33" stroke="#A855F7" stroke-opacity="0.38" stroke-width="0.9"/>
+        <text x="39.5" y="12.5" text-anchor="middle" fill="#BAE6FD" font-size="9.5" font-weight="600" class="font-mono">TypeScript</text>
+      </g>
+      <g transform="translate(107, 148)">
+        <rect width="66" height="18" rx="3" fill="#0F1C33" stroke="#A855F7" stroke-opacity="0.38" stroke-width="0.9"/>
+        <text x="33" y="12.5" text-anchor="middle" fill="#BAE6FD" font-size="9.5" font-weight="600" class="font-mono">Electron</text>
+      </g>
+      <g transform="translate(179, 148)">
+        <rect width="98" height="18" rx="3" fill="#0F1C33" stroke="#A855F7" stroke-opacity="0.38" stroke-width="0.9"/>
+        <text x="49" y="12.5" text-anchor="middle" fill="#BAE6FD" font-size="9.5" font-weight="600" class="font-mono">Web Audio DSP</text>
+      </g>
+      <g transform="translate(283, 148)">
+        <rect width="92" height="18" rx="3" fill="#0F1C33" stroke="#A855F7" stroke-opacity="0.38" stroke-width="0.9"/>
+        <text x="46" y="12.5" text-anchor="middle" fill="#BAE6FD" font-size="9.5" font-weight="600" class="font-mono">Windows SMTC</text>
+      </g>
+      <g transform="translate(22, 171)">
+        <rect width="54" height="18" rx="3" fill="#0F1C33" stroke="#A855F7" stroke-opacity="0.38" stroke-width="0.9"/>
+        <text x="27" y="12.5" text-anchor="middle" fill="#BAE6FD" font-size="9.5" font-weight="600" class="font-mono">Vitest</text>
+      </g>
+
+  <!-- Bottom tactical telemetry bar -->
+  <line x1="22" y1="196" x2="398" y2="196" stroke="#38BDF8" stroke-opacity="0.16" stroke-width="1"/>
+  <text x="22" y="212" fill="#64748B" font-size="9" font-weight="600" letter-spacing="1.1" class="font-mono">WEB · DESKTOP INSTALLER</text>
+  <text x="398" y="212" text-anchor="end" fill="#A855F7" font-size="9.5" font-weight="700" letter-spacing="1.1" class="font-mono">INSPECT SYSTEM ▸</text>
+</svg>
